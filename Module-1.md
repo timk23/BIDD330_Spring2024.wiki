@@ -1,3 +1,5 @@
+
+[HW1_PBI_Manual_TKim.docx](https://github.com/user-attachments/files/19770035/HW1_PBI_Manual_TKim.docx)
 # Module 1 Assignment
 
 My BI Solution can be seen in the following link:
